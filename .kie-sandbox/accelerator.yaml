@@ -1,0 +1,10 @@
+# This file was automatically created by BAMOE Canvas. Please don't modify it.
+bpmnDestinationFolder: src/main/resources/bpmn
+dmnDestinationFolder: src/main/resources/dmn
+gitRepositoryGitRef: 9.5.2-ibm-0002-decisions-quarkus-maven
+gitRepositoryUrl: https://github.com/IBM/bamoe-canvas-quarkus-accelerator
+iconUrl: images/quarkus-logo.png
+name: Decisions (Quarkus + Maven)
+otherFilesDestinationFolder: src/main/resources/others
+scesimDestinationFolder: src/test/resources/scesim
+appliedAt: '2026-12-17T23:06:16.088Z'

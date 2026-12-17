@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<definitions xmlns="https://www.omg.org/spec/DMN/20230324/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20230324/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" xmlns:kie="https://kie.org/dmn/extensions/1.0" expressionLanguage="https://www.omg.org/spec/DMN/20230324/FEEL/" namespace="https://kie.org/dmn/_3BFF6543-4697-4C29-AF20-B8E622597121" id="_370DC2EC-B59D-453D-9A4E-18A481386E98" name="Insurance Pricing">
-  <inputData name="Age" id="_A33974B4-3E37-4D4B-869B-674BDFC86373">
-    <variable name="Age" id="_ACA74946-078F-4C6C-8FDC-09D335E81982" typeRef="number" />
-  </inputData>
-  <inputData name="had previous incidents" id="_14C75636-256C-415F-B0B1-046C103F6175">
-    <variable name="had previous incidents" id="_17EE1FA9-7548-4B6C-8371-22F8374F9D2B" typeRef="boolean" />
-  </inputData>
+<definitions xmlns="https://www.omg.org/spec/DMN/20240513/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20230324/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" xmlns:kie="https://kie.org/dmn/extensions/1.0" xmlns:feel="https://www.omg.org/spec/DMN/20240513/FEEL/" expressionLanguage="https://www.omg.org/spec/DMN/20240513/FEEL/" namespace="https://kie.org/dmn/_3BFF6543-4697-4C29-AF20-B8E622597121" id="_370DC2EC-B59D-453D-9A4E-18A481386E98" name="Insurance Pricing">
   <decision name="Insurance Total Price" id="_3D58D6F2-CC40-4BBB-86E6-F5EDDD8A5FAB">
     <variable name="Insurance Total Price" id="_2E5FA120-0BE5-4F5F-BC4D-4D822507480D" typeRef="number" />
     <informationRequirement id="_04C37286-500C-4A55-9613-88A35662EC41">
@@ -85,6 +79,12 @@
       </rule>
     </decisionTable>
   </decision>
+  <inputData name="Age" id="_A33974B4-3E37-4D4B-869B-674BDFC86373">
+    <variable name="Age" id="_ACA74946-078F-4C6C-8FDC-09D335E81982" typeRef="number" />
+  </inputData>
+  <inputData name="had previous incidents" id="_14C75636-256C-415F-B0B1-046C103F6175">
+    <variable name="had previous incidents" id="_17EE1FA9-7548-4B6C-8371-22F8374F9D2B" typeRef="boolean" />
+  </inputData>
   <dmndi:DMNDI>
     <dmndi:DMNDiagram id="_88199DB2-B4E1-4E00-AC8A-D9BD22F05EC8" name="Default DRD" useAlternativeInputDataShape="false">
       <di:extension>
@@ -99,21 +99,21 @@
         </kie:ComponentsWidthsExtension>
       </di:extension>
       <dmndi:DMNShape id="_315413FB-A5F2-4890-8EEE-8797C9E791D4" dmnElementRef="_A33974B4-3E37-4D4B-869B-674BDFC86373" isCollapsed="false" isListedInputData="false">
-        <dc:Bounds x="140" y="180" width="160" height="80" />
+        <dc:Bounds x="0" y="300" width="160" height="80" />
       </dmndi:DMNShape>
       <dmndi:DMNShape id="_B40B04FC-DA9B-46A9-A9AC-DE97E9679F3A" dmnElementRef="_14C75636-256C-415F-B0B1-046C103F6175" isCollapsed="false" isListedInputData="false">
-        <dc:Bounds x="300" y="180" width="160" height="80" />
+        <dc:Bounds x="240" y="300" width="160" height="80" />
       </dmndi:DMNShape>
       <dmndi:DMNShape id="_5EEF8806-5DBC-42C3-809B-529809FFD121" dmnElementRef="_3D58D6F2-CC40-4BBB-86E6-F5EDDD8A5FAB" isCollapsed="false" isListedInputData="false">
-        <dc:Bounds x="220" y="40" width="160" height="80" />
+        <dc:Bounds x="112" y="112" width="160" height="80" />
       </dmndi:DMNShape>
       <dmndi:DMNEdge id="_DBD10443-5AF8-4FC9-8013-4C5BF9859952" dmnElementRef="_04C37286-500C-4A55-9613-88A35662EC41" sourceElement="_B40B04FC-DA9B-46A9-A9AC-DE97E9679F3A" targetElement="_5EEF8806-5DBC-42C3-809B-529809FFD121">
-        <di:waypoint x="380" y="220" />
-        <di:waypoint x="300" y="80" />
+        <di:waypoint x="320" y="300" />
+        <di:waypoint x="192" y="192" />
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="_1F378CB5-C333-4F0D-A9FD-79F92E7A517F" dmnElementRef="_1003CC0F-E653-4C69-936E-925DA6025940" sourceElement="_315413FB-A5F2-4890-8EEE-8797C9E791D4" targetElement="_5EEF8806-5DBC-42C3-809B-529809FFD121">
-        <di:waypoint x="220" y="220" />
-        <di:waypoint x="300" y="80" />
+        <di:waypoint x="80" y="300" />
+        <di:waypoint x="192" y="192" />
       </dmndi:DMNEdge>
     </dmndi:DMNDiagram>
   </dmndi:DMNDI>
